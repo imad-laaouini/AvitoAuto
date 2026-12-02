@@ -1,0 +1,9 @@
+node_modules/
+# Chrome profile (contains login session/cookies)
+user_data/
+# Runtime data
+inbox/
+processed/
+images/
+.env
+*.log

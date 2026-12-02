@@ -1,0 +1,11 @@
+{
+  "name": "avitoauto",
+  "version": "1.0.0",
+  "main": "watcher.js",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^5.0.0",
+    "fs-extra": "^11.3.2",
+    "puppeteer": "^24.32.0"
+  }
+}
